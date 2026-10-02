@@ -12,3 +12,5 @@ For Admin access policy name: Adminstaror access Type: AWS Managed-Job Function.
 -> IAM - Policies - Create Policy.
 
 -> Based On custom policy you may allow access or deny or restrict access to the user Based on policy and attach this policy to users or groups.
+-> Deny is the highest priority and need to allow on user level only.
+ 
