@@ -19,4 +19,11 @@ eg:1 Krishna was in new employee with admin full access
  Now Krishna will him self give access for S3 to his account. 
 ANS:- He can remove him self to avoid this type of things, its recommend to give least access to every user.
 
+
+Day 10: EC2 
+what is server:
+Server is a small computer or hardware system design to process our request like store the data, resources, services, or applications to other devices over the internet.
+server is called as instance in AWS.
+
+
  
